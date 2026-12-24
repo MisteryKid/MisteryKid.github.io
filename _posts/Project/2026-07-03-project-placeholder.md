@@ -14,11 +14,20 @@ layout: post
 
 ---
 
+## 2024
+- 시각장애인 버스 빈 좌석 안내 도움 서비스
+https://github.com/MisteryKid/2024-2_EGLAB_code/tree/main/%EC%9D%B4%EC%A7%80%EB%9E%A9%20%EB%A9%94%EC%9D%B4%EC%BB%A4%ED%86%A4
+
+
 ## 2025
 - 따라가(Taraga) Project
 2026-1 공개소프트웨어 수업에서 진행한 프로젝트 
 https://github.com/DGU-OSSP-3-3/2025-1-CSC4004-3-3-TtaRaGa 
 
+
+- 무기 피규어 검색 사이트 Project
+2026-2 데이터베이스설계 수업에서 진행한 프로젝트 
+https://github.com/MisteryKid/2025-2_DB_Design
 
 
 ## 2026
